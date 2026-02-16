@@ -1,0 +1,11 @@
+.env
+venv/
+.vscode/
+__pycache__/
+migrations/
+*.json
+*.sql
+*.csv
+*.log
+docs/
+logs/
